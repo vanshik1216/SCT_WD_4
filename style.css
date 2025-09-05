@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  body {
+    background-color: #b7cfd0;
+    color: #333;
+    min-height: 100vh;
+  }
+  
+  #navbar {
+    background-color: #eef9f9;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    padding: 0 30px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  #container {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+  }
+  
+  #todoForm {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.1);
+  }
+  
+  #task,
+  #time,
+  #add {
+    height: 45px;
+    padding: 10px 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background-color: #f7f7f7;
+    margin: 8px 0;
+    font-size: 1rem;
+  }
+  #add{
+    background-color:#8badaf ;
+    color: white;
+  }
+  #add:hover{
+    background-color: #b7cfd0;
+  }
+  #taskList {
+    list-style: none;
+  }
+  
+  #taskList li {
+    display: flex;
+    justify-content: space-between;
+    background: #f7f7f7;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+  }
+  
+  .delete-btn {
+    background: crimson;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .delete-btn:hover {
+    background: darkred;
+  }
+  
